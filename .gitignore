@@ -1,0 +1,21 @@
+# File data lokal
+/storage/*.json
+!/storage/.gitkeep
+
+# File pengujian sementara
+/tests/*.json
+
+# Environment dan konfigurasi pribadi
+.env
+.env.*
+
+# Log
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
