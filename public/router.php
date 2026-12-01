@@ -1,4 +1,3 @@
-
 <?php
 
 $path = parse_url(
@@ -6,15 +5,15 @@ $path = parse_url(
     PHP_URL_PATH
 ) ?: '/';
 
-// Mengarahkan semua endpoint API
+// Mengarahkan request API ke endpoint
 if (str_starts_with($path, '/api/')) {
 
     require __DIR__ . '/api/tasks.php';
 
-    return true;
+    exit;
 }
 
-// Mengizinkan akses file statis
+// Memeriksa file statis
 if ($path !== '/') {
 
     $requestedFile = realpath(__DIR__ . $path);
@@ -33,14 +32,7 @@ if ($path !== '/') {
     }
 }
 
-// Halaman utama akan dibuat pada tahap frontend
-if (file_exists(__DIR__ . '/index.php')) {
+// Mengarahkan request halaman utama
+require __DIR__ . '/index.php';
 
-    require __DIR__ . '/index.php';
-
-} else {
-
-    echo "Task Manager API Server Aktif";
-}
-
-return true;
+exit;

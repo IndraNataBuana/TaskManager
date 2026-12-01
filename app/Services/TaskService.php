@@ -1,4 +1,3 @@
-
 <?php
 
 require_once __DIR__ . '/../Models/Task.php';
@@ -50,6 +49,24 @@ class TaskService
                 "Gagal membaca data tugas."
             );
         }
+
+        // Menangani file JSON yang kosong
+if (trim($json) === '') {
+
+    if (
+        file_put_contents(
+            $this->storagePath,
+            '[]',
+            LOCK_EX
+        ) === false
+    ) {
+        throw new RuntimeException(
+            "Gagal menginisialisasi data tugas."
+        );
+    }
+
+    return [];
+}
 
         try {
             $data = json_decode(
