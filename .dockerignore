@@ -1,0 +1,15 @@
+.git
+.gitignore
+.vscode/
+.idea/
+
+.env
+.env.*
+
+*.log
+
+tests/
+storage/*.json
+
+.DS_Store
+Thumbs.db
