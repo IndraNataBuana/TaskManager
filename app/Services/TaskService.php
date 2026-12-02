@@ -381,18 +381,20 @@ if (trim($json) === '') {
         ];
 
         // Menghitung tugas berdasarkan status
-        foreach ($tasks as $task) {
+        for ($i = 0; $i < count($tasks); $i++) {
 
+            $task = $tasks[$i];
+        
             switch ($task->getStatus()) {
-
+        
                 case 'To Do':
                     $statistics['todo']++;
                     break;
-
+        
                 case 'Proses':
                     $statistics['inProgress']++;
                     break;
-
+        
                 case 'Selesai':
                     $statistics['completed']++;
                     break;
