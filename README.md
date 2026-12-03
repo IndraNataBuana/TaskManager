@@ -328,14 +328,4 @@ Pengembangan proyek dikelola menggunakan Git dengan riwayat commit bertahap yang
 
 Video tutorial dan demonstrasi aplikasi:
 
-[Tambahkan tautan Google Drive setelah video selesai dibuat]
-
-Pastikan akses video Google Drive diatur menjadi:
-
-**Anyone with the link - Viewer**
-
----
-
-**Task Manager**
-
-Website Manajemen Tugas Harian Berbasis PHP Native, RESTful API, dan Docker.
+https://drive.google.com/file/d/1ZL3_m9KT-bXcAt-skZc-bZbMVB-J1BOt/view?usp=sharing
